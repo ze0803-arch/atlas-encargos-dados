@@ -8,14 +8,30 @@ SHA-256 deste arquivo: ____   Depósito (Zenodo/OSF, DOI): ____
 Margem ampla e estrita como % da receita total da MSC (regra D68). Cobertura mínima de 65% por ano; UF com menos de 40 calculados ou 40% de cobertura fica fora da leitura por Estado.
 
 ## 2. Hipóteses e critérios (Quadro 7)
-| Hipótese | Medida | Critério de confirmação | Limiar (definir com orientador) |
-|---|---|---|---|
-| H1 | margem por quintil de PIB pc, dentro de UF e faixa | ____ | ____ |
-| H2 | exposição = folha da educação ÷ receita livre; efeito do reajuste na margem; placebo saúde | ____ | ____ |
-| H3 | terço rico × terço pobre, dentro de UF e faixa | ≥3/4 das UFs e ≥2/3 dos grupos | ____ |
-| H4a | municípios < 10% da mediana de UF×faixa | ≥10% e razão entre extremos ≥3 | ____ |
-| H4b | ISS: base (valor adicionado) × alíquota efetiva. IPTU: lançado, taxa de realização, recuperação da dívida ativa. ITBI: sem base direta; ITBI por habitante contra IPTU lançado por habitante (base indireta, exploratório) | ____ | ____ |
-| H5 | jurídica | ____ | ____ |
+Redação das hipóteses (versão de 30/11/2026, a aprovar): ver a seção "Texto das hipóteses" abaixo. Campos "____" ficam em aberto até a decisão do autor e do orientador.
+
+| Hipótese | Medida | Critério de confirmação | Critério de refutação | Limiar (definir com orientador) |
+|---|---|---|---|---|
+| H1 | margem por quintil de PIB pc, dentro de UF e faixa | diferença Q5−Q1 de margem positiva e diferença Q5−Q1 no destino fixado maior que a diferença na receita livre | diferença não se repete, ou a maior parte dela vem da receita livre | ____ |
+| H2 | exposição = folha da educação ÷ receita livre, antes do reajuste; efeito = variação da margem no ano do reajuste; placebo saúde | ____ | ____ | ____ |
+| H3 | terço rico × terço pobre, dentro de UF e faixa | ≥3/4 das UFs e ≥2/3 dos grupos | ____ | ____ |
+| H4a | municípios < 10% da mediana de UF×faixa | grupo ≥10% dos municípios e razão entre extremos ≥3 | ____ | ____ |
+| H4b (exploratória, sem critério de prova) | ISS: base (valor adicionado) × alíquota efetiva. IPTU: lançado, taxa de realização, recuperação da dívida ativa. ITBI: sem base direta; ITBI por habitante contra IPTU lançado por habitante (base indireta) | não se aplica | não se aplica | não se aplica |
+| H4c (exploratória, sem critério de prova) | REGIC 2018: dependentes (grupos 4–5) × centros (1–3), células faixa × quintil com ≥5 municípios; limiar provisório de 15% | não se aplica | não se aplica | 15% provisório |
+| H5 | jurídica | análise jurídica apoiada em H1 a H4 | texto constitucional ou STF limitam o § 7º ao agregado; ou fonte já proporcional à necessidade e sem destino fixado | não se aplica |
+
+### Texto das hipóteses (a aprovar)
+As hipóteses são as respostas provisórias que a pesquisa vai testar. Cada uma tem um critério que a confirma e outro que a derruba (critério de refutação), fixados antes de ver os dados dos anos de prova (Capítulo 10, seção 10.8). O ano de 2023 foi usado para testar o método e formular as hipóteses; por isso, é exploratório e não conta como prova. Os anos de 2024 a 2026 são confirmatórios: as regras de decisão são registradas e seladas, com a data e a identificação do arquivo, antes de abri-los.
+
+**H1 — Capacidade e margem (confirmatória).** Municípios de maior capacidade econômica têm margem de decisão maior, em percentual da receita total. A diferença vem sobretudo da parcela da receita que chega com destino fixado, e não da receita livre. Confirma-se se a diferença de margem entre o quintil mais rico e o mais pobre de PIB por habitante, dentro de cada Estado e faixa de população, for positiva e se a diferença no destino fixado for maior que a diferença na receita livre. Afasta-se se a diferença de margem não se repetir ou se a maior parte dela vier da receita livre.
+
+**H2 — O mesmo reajuste pesa mais em quem tem menos (confirmatória, com desenho de causa).** O reajuste nacional do piso do magistério reduz mais a margem dos municípios em que a folha do magistério pesa mais na receita livre, e esses municípios se concentram na faixa de menor capacidade. A exposição é a folha da educação dividida pela receita livre, medida antes do reajuste; o efeito é a variação da margem no ano do reajuste, comparada com um placebo na saúde.
+
+**H3 — A diferença existe dentro do mesmo Estado (confirmatória).** A relação entre capacidade e margem não é só diferença entre Estados: aparece entre municípios do mesmo Estado e da mesma faixa de população. Confirma-se se o terço mais rico tiver margem maior que o terço mais pobre em pelo menos três quartos dos Estados e em dois terços dos grupos de Estado e faixa.
+
+**H4 — Arrecadação própria e art. 11 da LRF (descritiva, confirmatória).** Uma parte relevante dos municípios fica abaixo de um critério objetivo de arrecadação dos impostos próprios, e eles se concentram na faixa de menor capacidade. O critério é arrecadar menos de 10% da mediana do Estado na mesma faixa de população; a hipótese se confirma se esse grupo for de pelo menos 10% dos municípios e a razão entre os extremos de arrecadação for de pelo menos 3. Ficar abaixo do critério não equivale a descumprir o art. 11: o teste mostra onde está a dificuldade de arrecadar. A decomposição por tributo (IPTU, ISS e ITBI) e a comparação por hierarquia urbana são análises exploratórias, que ajudam a interpretar o resultado e não o testam.
+
+**H5 — Consequência jurídica (tese a demonstrar).** O art. 167, § 7º, lido com a ADI 7.222, a autonomia municipal (arts. 18 e 30), o dever de reduzir desigualdades (art. 3º, III), a cooperação entre os entes (art. 23, parágrafo único) e a divisão equilibrada do FPM (art. 161, II): (1) alcança os encargos criados ou aumentados por norma posterior a 22 de dezembro de 2022, inclusive a lei que regulamenta encargo criado por emenda constitucional e a alteração unilateral das regras de programa ao qual o município aderiu; (2) exige que a fonte indicada seja suficiente em cada grupo de municípios, e não apenas na média; (3) torna o encargo exigível do município na medida da fonte que ele recebe, cabendo a diferença a quem o criou, como decidiu o STF no piso da enfermagem; (4) não impõe a forma da compensação: a transferência vinculada que cobre o custo satisfaz a regra, mas a parte não coberta, paga com receita livre, é encargo sem fonte, e a forma é relevante para medir o espaço real de escolha. A H5 é demonstrada por análise jurídica, apoiada nos resultados de H1 a H4. Ela é afastada se o texto da Constituição ou o STF limitarem o § 7º a garantir recursos no agregado, ou se os dados mostrarem que a fonte já é proporcional à necessidade e chega sem destino fixado.
 
 ## 3. Regras de dados
 Tolerância MSC×DCA: 3% (regra, D73); 1% como sensibilidade. Cobertura 2023 com 3%: 4.336 de 5.570 entes (77,8%); com 1%: 4.121 (74,0%). Municípios não calculados: reportar motivo (divergência MSC×DCA, natureza de receita ausente, RREO vazio, RCL suspeita) e fazer sensibilidade por limites de pior caso de Manski (`analises/limites_manski.py`) e por ponderação.

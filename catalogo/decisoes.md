@@ -366,3 +366,6 @@ Cota-Parte FPM do SIOPS contra a natureza 17115111 da MSCE (analises/fpm_naciona
 - Despesa: despesa liquidada da MSCE (contas 622130300/400/700, as de liq_msc) aberta por grupo de natureza (6 grupos) e por função (8 grupos); cada abertura fecha com liq_msc dentro de 3% em 100% dos 4.238 municípios com matrizes brutas. 182 municípios (AM, RS, PR, SC, MG…) não informam natureza da despesa: entram só na abertura por função (analises/composicao_despesa.py e composicao_despesa_resumo.py).
 - Ficha do município mostra a composição ao lado da média/mediana dos pares; 98 dos 4.336 calculados não têm matriz bruta nesta máquina e aparecem sem composição.
 - Pendente: conferir a classificação das naturezas de receita (especialmente "voluntárias") com a tabela do MCASP.
+
+## D78 — Redação das hipóteses no registro (30/11/2026, a aprovar)
+Texto das hipóteses H1–H5 copiado do texto do autor para o registro, com acréscimos assinalados: critério e refutação de H1 (diferença Q5−Q1 no destino fixado maior que na receita livre), definição de exposição e efeito de H2, limiares numéricos de H3 e H4a já constantes do registro, H4b e H4c como exploratórias sem critério de prova. Limiares de H1 e H2 em branco. Nada selado.
