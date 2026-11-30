@@ -369,3 +369,6 @@ Cota-Parte FPM do SIOPS contra a natureza 17115111 da MSCE (analises/fpm_naciona
 
 ## D78 — Redação das hipóteses no registro (30/11/2026, a aprovar)
 Texto das hipóteses H1–H5 copiado do texto do autor para o registro, com acréscimos assinalados: critério e refutação de H1 (diferença Q5−Q1 no destino fixado maior que na receita livre), definição de exposição e efeito de H2, limiares numéricos de H3 e H4a já constantes do registro, H4b e H4c como exploratórias sem critério de prova. Limiares de H1 e H2 em branco. Nada selado.
+
+## D79 — H4b e H4c passam a confirmatórias (30/11/2026, a aprovar)
+Pela redação do autor, H4 tem três partes (a concentração, b base e não cobrança, c base fora do território), todas decididas com 2024–2026 pelo Quadro 7; H4b e H4c foram acrescentadas depois do teste exploratório de 2023 e antes de abrir os dados confirmatórios, e o texto diz isso. Isso substitui a classificação "exploratória" de D78 para H4b/H4c. Consequência: precisam de critério de confirmação, de refutação e limiar antes do selo (o corte de 15% da H4c e a decomposição base × cobrança da H4b continuam abertos). Limites conhecidos de H4c: circularidade entre o quintil de PIB e o valor adicionado dos serviços; REGIC 2018 e valor adicionado de 2021.
