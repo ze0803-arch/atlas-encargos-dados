@@ -42,6 +42,15 @@ c) torna o encargo exigível do município na medida da fonte que ele recebe, ca
 d) não impõe a forma da compensação: a transferência vinculada que cobre o custo satisfaz a regra, mas a parte não coberta, paga com receita livre, é encargo sem fonte, e a forma é relevante para medir o espaço real de escolha.
 A H5 é demonstrada por análise jurídica, apoiada nos resultados de H1 a H4. Ela é afastada se o texto da Constituição ou o STF limitarem o § 7º a garantir recursos no agregado, ou se os dados mostrarem que a fonte já é proporcional à necessidade e chega sem destino fixado.
 
+### Propostas de regra para H3, H4b e H4c (a decidir; nada fixado)
+Os números de 2023 abaixo são só ilustração do método, e não limiares.
+
+**H3, refutação.** Refuta-se se o terço rico tiver margem maior que o terço pobre em menos de 3/4 das UFs ou em menos de 2/3 dos grupos de UF e faixa, ou se o sinal da diferença se inverter na média ponderada dos grupos. UF com menos de 40 calculados fica fora.
+
+**H4b, decomposição base × cobrança (IPTU como medida principal; ISS como secundária).** Arrecadação por habitante = lançado por habitante × taxa de realização, então em logaritmo a diferença Q5−Q1 do arrecadado se divide em parte da base (diferença do lançado) e parte da cobrança (diferença da taxa). A taxa só entra nos municípios que contabilizam por competência (lançado diferente de arrecadado), porque nos demais ela é 1 por construção. Confirma-se se a parte da base for maior que 50% da diferença em pelo menos ____ dos anos confirmatórios; refuta-se se a parte da cobrança for maior que 50%. Complemento: a recuperação da dívida ativa por quintil, só descritiva. ISS: mesma decomposição, com valor adicionado dos serviços como base e alíquota efetiva como cobrança. Ilustração 2023: razão Q5/Q1 de 53,7 no lançado e 49,0 no arrecadado, base explicando 102% da diferença em log.
+
+**H4c, critério.** Razão = mediana dos dependentes (grupos 4–5 do REGIC) dividida pela mediana dos centros (grupos 1–3), em células de faixa de população × quintil de PIB por habitante com ao menos 5 municípios de cada lado. Confirma-se se a razão agregada for ≤ ____ (provisório: 0,85) tanto no valor adicionado dos serviços quanto no ISS por habitante, e se pelo menos 2/3 das células ficarem abaixo de 1. Refuta-se se a razão agregada for ≥ 0,95 em qualquer das duas medidas. Entre 0,85 e 0,95: inconclusivo e declarado assim. Sensibilidade obrigatória: só o grupo 5 contra 1–4. Ilustração 2023: razões de 0,82 (valor adicionado) e 0,73 (ISS); 18 de 22 e 19 de 21 células abaixo de 1. Limites a declarar: circularidade entre quintil de PIB e valor adicionado; REGIC de 2018 e valor adicionado de 2021.
+
 ## 3. Regras de dados
 Tolerância MSC×DCA: 3% (regra, D73); 1% como sensibilidade. Cobertura 2023 com 3%: 4.336 de 5.570 entes (77,8%); com 1%: 4.121 (74,0%). Municípios não calculados: reportar motivo (divergência MSC×DCA, natureza de receita ausente, RREO vazio, RCL suspeita) e fazer sensibilidade por limites de pior caso de Manski (`analises/limites_manski.py`) e por ponderação.
 
